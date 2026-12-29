@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 160" fill="#adc6ff" font-family="monospace" font-size="10">
+  <!-- data/processed/electricity_features.csv, Global_active_power on 2006-12-24. 20 pixels per kW. -->
+  <text x="18" y="22">Observed household power (kW)</text>
+  <text x="342" y="22" text-anchor="end">24 Dec 2006</text>
+  <path stroke="#314a74" d="M36 44H335M36 84H335M36 124H335"/>
+  <text x="18" y="48">4</text><text x="18" y="88">2</text><text x="18" y="128">0</text>
+  <polyline fill="none" stroke="#adc6ff" stroke-width="2" points="36,43.44 49,58.49 62,77.94 75,91.86 88,92.48 101,91.36 114,86.10 127,94.47 140,95.44 153,69.49 166,70.49 179,82.14 192,94.00 205,59.20 218,96.57 231,62.06 244,83.86 257,90.27 270,113.90 283,114.92 296,114.52 309,114.32 322,114.40 335,114.27"/>
+  <g text-anchor="middle"><text x="36" y="145">00:00</text><text x="114" y="145">06:00</text><text x="192" y="145">12:00</text><text x="270" y="145">18:00</text><text x="335" y="145">23:00</text></g>
+</svg>

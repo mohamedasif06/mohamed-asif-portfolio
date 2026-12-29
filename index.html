@@ -3,12 +3,12 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Portfolio of Mohamed Asif, a B.Tech Information Technology student focused on Data Analytics, Python, SQL, Excel, Power BI, Machine Learning, and Artificial Intelligence.">
-  <meta property="og:title" content="Mohamed Asif | Aspiring Data Analyst">
-  <meta property="og:description" content="Aspiring Data Analyst building practical solutions with Python, SQL, Excel, and Power BI.">
+  <meta name="description" content="Mohamed Asif is a B.Tech Information Technology student exploring Data Analytics, Machine Learning, Artificial Intelligence, and backend development through practical projects and continuous learning.">
+  <meta property="og:title" content="Mohamed Asif | Data Analytics, AI &amp; ML Portfolio">
+  <meta property="og:description" content="Mohamed Asif is a B.Tech Information Technology student exploring Data Analytics, Machine Learning, Artificial Intelligence, and backend development through practical projects and continuous learning.">
   <meta property="og:type" content="website">
   <meta name="theme-color" content="#06080d">
-  <title>Mohamed Asif | Aspiring Data Analyst</title>
+  <title>Mohamed Asif | Data Analytics, AI &amp; ML Portfolio</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Geist:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..24,300..500,0..1,-50..200" rel="stylesheet">
@@ -18,7 +18,12 @@
     tailwind.config={theme:{extend:{colors:{brand:{400:'#adc6ff',500:'#3b82f6'},obsidian:{950:'#06080d',900:'#090b10',850:'#0e1118',800:'#141824'}},fontFamily:{sans:['Geist','sans-serif'],mono:['JetBrains Mono','monospace']}}}}
   </script>
   <style>
-    body{background:#06080d;color:#f1f3f9;font-feature-settings:"cv02","cv03","cv04";overflow-x:hidden}.grid-bg{background-image:linear-gradient(to right,rgba(255,255,255,.03) 1px,transparent 1px),linear-gradient(to bottom,rgba(255,255,255,.03) 1px,transparent 1px);background-size:32px 32px}.glow{background:radial-gradient(ellipse at 50% 0%,rgba(59,130,246,.16),transparent 70%)}.nav-link{color:#a3a3a3;transition:.2s}.nav-link:hover,.nav-link[aria-current="true"]{color:#fff}.card{background:rgba(255,255,255,.02);border:1px solid rgba(255,255,255,.08)}.card:hover{border-color:rgba(173,198,255,.35)}.project-preview{height:10rem;overflow:hidden;background:#0a0e17;border-bottom:1px solid rgba(255,255,255,.07);transition:transform .35s ease,filter .35s ease}.project-preview svg{display:block;width:100%;height:100%;transition:transform .35s ease}.card:hover .project-preview svg{transform:scale(1.035)}.sr-focus:focus-visible, a:focus-visible, button:focus-visible{outline:2px solid #adc6ff;outline-offset:4px}@media(max-width:767px){#mobile-menu[data-open="false"]{display:none}}
+    body{background:#06080d;color:#f1f3f9;font-feature-settings:"cv02","cv03","cv04";overflow-x:hidden}.grid-bg{background-image:linear-gradient(to right,rgba(255,255,255,.03) 1px,transparent 1px),linear-gradient(to bottom,rgba(255,255,255,.03) 1px,transparent 1px);background-size:32px 32px}.glow{background:radial-gradient(ellipse at 50% 0%,rgba(59,130,246,.16),transparent 70%)}.nav-link{color:#a3a3a3;transition:.2s}.nav-link:hover,.nav-link[aria-current="true"]{color:#fff}.card{background:rgba(255,255,255,.02);border:1px solid rgba(255,255,255,.08)}.card:hover{border-color:rgba(173,198,255,.35)}.project-preview{height:10rem;overflow:hidden;background:#0a0e17;border-bottom:1px solid rgba(255,255,255,.07);transition:transform .35s ease,filter .35s ease}.project-preview img{display:block;width:100%;height:100%;object-fit:contain;transition:transform .35s ease}.card:hover .project-preview img{transform:scale(1.035)}.sr-focus:focus-visible, a:focus-visible, button:focus-visible{outline:2px solid #adc6ff;outline-offset:4px}@media(max-width:767px){#mobile-menu[data-open="false"]{display:none}}
+    #projects .project-preview { flex: none; }
+    #projects article:focus-within .project-preview img { transform: scale(1.035); }
+    @media (prefers-reduced-motion: reduce) {
+      #projects .project-preview img { transition: none; transform: none; }
+    }
   </style>
 </head>
 <body class="font-sans antialiased">
@@ -54,29 +59,184 @@
   </header>
   <main class="relative z-10">
     <section id="home" class="max-w-6xl mx-auto px-5 sm:px-8 pt-24 pb-20 sm:pt-32 sm:pb-28">
-      <div class="max-w-3xl"><p class="font-mono text-xs uppercase tracking-[.2em] text-brand-400 mb-5">Data analytics student · Trichy, India</p><h1 class="text-4xl sm:text-6xl font-semibold tracking-tight text-white leading-[1.08]">Mohamed Asif</h1><h2 class="mt-3 text-xl sm:text-2xl font-medium tracking-tight text-white">Turning raw data into <span class="text-brand-400">clearer decisions.</span></h2><p class="mt-7 max-w-2xl text-base sm:text-lg text-neutral-400 leading-relaxed">Aspiring Data Analyst building practical solutions with Python, SQL, Excel, and Power BI.</p><div class="mt-9 flex flex-wrap gap-3"><a href="#projects" class="inline-flex items-center gap-2 rounded-xl bg-white text-black px-5 py-3 text-sm font-semibold hover:bg-neutral-200">View projects <span class="material-symbols-outlined text-base">arrow_downward</span></a><a href="#contact" class="inline-flex items-center gap-2 rounded-xl border border-white/[.12] bg-white/[.03] px-5 py-3 text-sm font-semibold hover:bg-white/[.08]">Get in touch</a></div></div>
-      <div class="grid sm:grid-cols-3 gap-3 mt-16"><div class="card rounded-xl p-4"><span class="font-mono text-[10px] text-neutral-500 uppercase">Education</span><p class="mt-1 text-sm font-medium">B.Tech Information Technology</p></div><div class="card rounded-xl p-4"><span class="font-mono text-[10px] text-neutral-500 uppercase">Academic year</span><p class="mt-1 text-sm font-medium">Third Year · CGPA 7.54/10</p></div><div class="card rounded-xl p-4"><span class="font-mono text-[10px] text-neutral-500 uppercase">Expected graduation</span><p class="mt-1 text-sm font-medium">2028</p></div></div>
+      <div class="max-w-3xl"><p class="font-mono text-xs uppercase tracking-[.2em] text-brand-400 mb-5">B.Tech IT Student | Data Analytics | AI &amp; ML Enthusiast</p><h1 class="text-4xl sm:text-6xl font-semibold tracking-tight text-white leading-[1.08]">Mohamed Asif</h1><h2 class="mt-3 text-xl sm:text-2xl font-medium tracking-tight text-white">Turning data into insights and <span class="text-brand-400">intelligent solutions.</span></h2><p class="mt-7 max-w-2xl text-base sm:text-lg text-neutral-400 leading-relaxed">Aspiring Data Analyst with a growing foundation in Machine Learning and Artificial Intelligence, building practical solutions through data analytics, predictive modelling, and application development.</p><div class="mt-9 flex flex-wrap gap-3"><a href="#projects" class="inline-flex items-center gap-2 rounded-xl bg-white text-black px-5 py-3 text-sm font-semibold hover:bg-neutral-200">View projects <span class="material-symbols-outlined text-base">arrow_downward</span></a><a href="#contact" class="inline-flex items-center gap-2 rounded-xl border border-white/[.12] bg-white/[.03] px-5 py-3 text-sm font-semibold hover:bg-white/[.08]">Get in touch</a></div></div>
+      <div class="grid sm:grid-cols-3 gap-3 mt-16"><div class="card rounded-xl p-4"><span class="font-mono text-[10px] text-neutral-500 uppercase">Education</span><p class="mt-1 text-sm font-medium">B.Tech Information Technology</p><p class="mt-1 text-xs text-neutral-400">K. Ramakrishnan College of Engineering</p></div><div class="card rounded-xl p-4"><span class="font-mono text-[10px] text-neutral-500 uppercase">Academic year</span><p class="mt-1 text-sm font-medium">Third Year · CGPA 7.54/10</p></div><div class="card rounded-xl p-4"><span class="font-mono text-[10px] text-neutral-500 uppercase">Expected graduation</span><p class="mt-1 text-sm font-medium">2028</p></div></div>
     </section>
     <div class="h-px bg-gradient-to-r from-transparent via-white/[.08] to-transparent"></div>
-    <section id="about" class="max-w-6xl mx-auto px-5 sm:px-8 py-24 sm:py-32 grid lg:grid-cols-12 gap-12"><div class="lg:col-span-4"><p class="font-mono text-xs text-brand-400 uppercase tracking-widest">About me</p><h2 class="mt-3 text-3xl sm:text-4xl font-semibold tracking-tight">Learning by building.</h2></div><div class="lg:col-span-8 text-neutral-400 leading-relaxed space-y-5"><p>I am a third-year B.Tech Information Technology student at K. Ramakrishnan College of Engineering, passionate about Data Analytics, Machine Learning, and Artificial Intelligence. I am building a strong foundation in Python, SQL, Excel, Power BI, statistics, and data visualization through practical projects and real-world datasets.</p><p>I enjoy cleaning and exploring data, identifying meaningful patterns, creating dashboards, and transforming raw information into useful business insights. My work so far includes data cleaning and preprocessing, exploratory analysis, SQL analytics, Excel dashboards, Power BI reports, and Python and SQL problem solving.</p></div></section>
+    <section id="about" class="max-w-6xl mx-auto px-5 sm:px-8 py-24 sm:py-32 grid lg:grid-cols-12 gap-12"><div class="lg:col-span-4"><p class="font-mono text-xs text-brand-400 uppercase tracking-widest">About me</p><h2 class="mt-3 text-3xl sm:text-4xl font-semibold tracking-tight">Learning by building.</h2></div><div class="lg:col-span-8 text-neutral-400 leading-relaxed space-y-5">
+      <p>I am a third-year B.Tech Information Technology student at K. Ramakrishnan College of Engineering with a strong interest in Data Analytics, Machine Learning, and Artificial Intelligence.</p>
+      <p>I enjoy turning raw data into useful insights, building interactive dashboards, developing predictive models, and creating applications that solve real-world problems.</p>
+      <p>My projects cover data cleaning, exploratory data analysis, SQL analytics, business intelligence, machine learning model development, and backend development with Python.</p>
+      <p>I’m currently studying statistics, machine learning, data structures and algorithms, backend development, and agentic AI through independent study and practical projects.</p>
+    </div></section>
     <div class="h-px bg-gradient-to-r from-transparent via-white/[.08] to-transparent"></div>
     <section id="skills" class="max-w-6xl mx-auto px-5 sm:px-8 py-24 sm:py-32"><p class="font-mono text-xs text-brand-400 uppercase tracking-widest">Capabilities</p><h2 class="mt-3 text-3xl sm:text-4xl font-semibold tracking-tight">Tools I use to explore, analyze, and communicate data.</h2><div class="grid md:grid-cols-2 gap-5 mt-12">
-      <article class="card rounded-2xl p-6"><h3 class="font-semibold">Programming &amp; Data Analysis</h3><p class="mt-2 text-sm text-neutral-400">Python, Pandas, NumPy, Matplotlib, Seaborn, Exploratory Data Analysis, Data Cleaning, Data Visualization</p></article>
-      <article class="card rounded-2xl p-6"><h3 class="font-semibold">SQL &amp; Databases</h3><p class="mt-2 text-sm text-neutral-400">SQL, MySQL, Joins, Aggregations, Subqueries, CTEs, CASE Statements, Window Functions</p></article>
-      <article class="card rounded-2xl p-6"><h3 class="font-semibold">Business Intelligence</h3><p class="mt-2 text-sm text-neutral-400">Microsoft Excel, Pivot Tables, Excel Charts, Calculated Metrics, Power BI, Power Query, DAX Fundamentals, Interactive Dashboards</p></article>
-      <article class="card rounded-2xl p-6"><h3 class="font-semibold">Tools &amp; current study</h3><p class="mt-2 text-sm text-neutral-400">Git, GitHub, Visual Studio Code · Currently learning Statistics, Advanced Power BI, and Machine Learning Fundamentals.</p></article>
+      <article class="card rounded-2xl p-6"><h3 class="font-semibold">Programming</h3><p class="mt-2 text-sm text-neutral-400">Python, SQL, Java (basic)</p></article>
+      <article class="card rounded-2xl p-6"><h3 class="font-semibold">Data Analytics</h3><p class="mt-2 text-sm text-neutral-400">NumPy, Pandas, Exploratory Data Analysis, Data Cleaning, Data Preprocessing</p></article>
+      <article class="card rounded-2xl p-6"><h3 class="font-semibold">SQL &amp; Databases</h3><p class="mt-2 text-sm text-neutral-400">MySQL, Joins and Aggregations, Subqueries, Common Table Expressions, CASE Statements, Window Functions</p></article>
+      <article class="card rounded-2xl p-6"><h3 class="font-semibold">Data Visualization &amp; Business Intelligence</h3><p class="mt-2 text-sm text-neutral-400">Microsoft Excel, Pivot Tables, Excel Charts, Calculated Metrics, Matplotlib, Seaborn, Power BI, Power Query, DAX Fundamentals, Interactive Dashboards</p></article>
+      <article class="card rounded-2xl p-6"><h3 class="font-semibold">Machine Learning</h3><p class="mt-2 text-sm text-neutral-400">Scikit-learn, XGBoost, Regression, Classification, Feature Engineering, Model Training, Model Evaluation, Predictive Modelling</p></article>
+      <article class="card rounded-2xl p-6"><h3 class="font-semibold">Backend Development</h3><p class="mt-2 text-sm text-neutral-400">Flask, REST APIs<br><span class="text-brand-400">Currently learning</span> · FastAPI, SQLAlchemy, Pydantic</p></article>
+      <article class="card rounded-2xl p-6"><h3 class="font-semibold">Developer Tools</h3><p class="mt-2 text-sm text-neutral-400">Git, GitHub, Visual Studio Code</p></article>
+      <article class="card rounded-2xl p-6"><h3 class="font-semibold">Currently Learning</h3><p class="mt-2 text-sm text-neutral-400">Statistics, Machine Learning, Agentic AI, Backend Development, Data Structures and Algorithms, Advanced Power BI</p></article>
     </div></section>
     <div class="h-px bg-gradient-to-r from-transparent via-white/[.08] to-transparent"></div>
-    <section id="projects" class="max-w-6xl mx-auto px-5 sm:px-8 py-24 sm:py-32"><p class="font-mono text-xs text-brand-400 uppercase tracking-widest">Selected work</p><h2 class="mt-3 text-3xl sm:text-4xl font-semibold tracking-tight">Practical analysis, dashboards, and insights.</h2><div class="grid lg:grid-cols-3 gap-5 mt-12">
-      <article class="card rounded-2xl overflow-hidden flex flex-col"><div class="project-preview" role="img" aria-label="Netflix data analysis preview with title count, genre distribution, and viewing trend charts"><svg viewBox="0 0 360 160" preserveAspectRatio="none"><defs><pattern id="gridA" width="26" height="26" patternUnits="userSpaceOnUse"><path d="M26 0H0V26" fill="none" stroke="#fff" stroke-opacity=".04"/></pattern><linearGradient id="lineA" x1="0" x2="1"><stop stop-color="#3b82f6"/><stop offset="1" stop-color="#adc6ff"/></linearGradient></defs><rect width="360" height="160" fill="#0a0e17"/><rect width="360" height="160" fill="url(#gridA)"/><text x="20" y="23" fill="#adc6ff" font-family="monospace" font-size="8" letter-spacing="1.4">NETFLIX · DATA ANALYSIS</text><rect x="20" y="35" width="90" height="35" rx="5" fill="#141824" stroke="#ffffff" stroke-opacity=".1"/><text x="30" y="49" fill="#8d96a9" font-family="monospace" font-size="7">TITLES</text><text x="30" y="63" fill="#fff" font-family="sans-serif" font-size="15" font-weight="600">7.9K</text><rect x="121" y="35" width="90" height="35" rx="5" fill="#141824" stroke="#ffffff" stroke-opacity=".1"/><text x="131" y="49" fill="#8d96a9" font-family="monospace" font-size="7">MOVIES</text><text x="131" y="63" fill="#fff" font-family="sans-serif" font-size="15" font-weight="600">69%</text><rect x="222" y="35" width="118" height="35" rx="5" fill="#141824" stroke="#ffffff" stroke-opacity=".1"/><text x="232" y="49" fill="#8d96a9" font-family="monospace" font-size="7">TOP RATING</text><text x="232" y="63" fill="#fff" font-family="sans-serif" font-size="15" font-weight="600">TV-MA</text><text x="20" y="94" fill="#8d96a9" font-family="monospace" font-size="7">CONTENT ADDED</text><path d="M21 138 L62 128 L99 134 L138 106 L180 114 L217 89 L260 96 L299 59 L339 72" fill="none" stroke="url(#lineA)" stroke-width="2.5"/><path d="M21 138 L62 128 L99 134 L138 106 L180 114 L217 89 L260 96 L299 59 L339 72V145H21Z" fill="#3b82f6" fill-opacity=".09"/><circle cx="299" cy="59" r="3.5" fill="#adc6ff"/></svg></div><div class="p-6 flex flex-col flex-1"><h3 class="font-semibold text-lg">Netflix Data Analysis</h3><p class="mt-3 text-sm leading-relaxed text-neutral-400">Explored 7,900+ Netflix titles after cleaning missing, duplicate, and inconsistent data. Analyzed content types, genres, countries, ratings, release years, duration, and additions.</p><div class="mt-5 flex flex-wrap gap-1.5"><span class="tag">Python</span><span class="tag">Pandas</span><span class="tag">Seaborn</span></div><a class="mt-6 inline-flex items-center gap-1 text-sm font-semibold text-brand-400 hover:text-white" target="_blank" rel="noopener noreferrer" href="https://github.com/mohamedasif06/Netflix-Data-Analysis">View Project <span class="material-symbols-outlined text-base">arrow_outward</span></a></div></article>
-      <article class="card rounded-2xl overflow-hidden flex flex-col"><div class="project-preview" role="img" aria-label="Netflix content analytics dashboard preview with KPI cards, category chart, and country analysis"><svg viewBox="0 0 360 160" preserveAspectRatio="none"><defs><pattern id="gridB" width="26" height="26" patternUnits="userSpaceOnUse"><path d="M26 0H0V26" fill="none" stroke="#fff" stroke-opacity=".04"/></pattern></defs><rect width="360" height="160" fill="#0a0e17"/><rect width="360" height="160" fill="url(#gridB)"/><text x="20" y="23" fill="#adc6ff" font-family="monospace" font-size="8" letter-spacing="1.4">NETFLIX · CONTENT DASHBOARD</text><rect x="20" y="35" width="62" height="29" rx="4" fill="#141824"/><rect x="89" y="35" width="62" height="29" rx="4" fill="#141824"/><rect x="158" y="35" width="62" height="29" rx="4" fill="#141824"/><text x="28" y="47" fill="#8d96a9" font-family="monospace" font-size="6">TITLES</text><text x="28" y="59" fill="#fff" font-family="sans-serif" font-size="12" font-weight="600">8,807</text><text x="97" y="47" fill="#8d96a9" font-family="monospace" font-size="6">RATINGS</text><text x="97" y="59" fill="#fff" font-family="sans-serif" font-size="12" font-weight="600">74</text><text x="166" y="47" fill="#8d96a9" font-family="monospace" font-size="6">COUNTRIES</text><text x="166" y="59" fill="#fff" font-family="sans-serif" font-size="12" font-weight="600">123</text><rect x="20" y="79" width="148" height="61" rx="5" fill="#141824" stroke="#fff" stroke-opacity=".08"/><text x="30" y="93" fill="#8d96a9" font-family="monospace" font-size="7">TYPE DISTRIBUTION</text><rect x="33" y="107" width="76" height="10" rx="3" fill="#3b82f6"/><rect x="109" y="107" width="35" height="10" rx="3" fill="#adc6ff"/><text x="33" y="131" fill="#b6bfd0" font-family="monospace" font-size="6">MOVIES  69%</text><rect x="181" y="79" width="159" height="61" rx="5" fill="#141824" stroke="#fff" stroke-opacity=".08"/><text x="191" y="93" fill="#8d96a9" font-family="monospace" font-size="7">CONTENT BY COUNTRY</text><rect x="195" y="122" width="14" height="10" rx="2" fill="#314a74"/><rect x="219" y="111" width="14" height="21" rx="2" fill="#3b82f6"/><rect x="243" y="99" width="14" height="33" rx="2" fill="#adc6ff"/><rect x="267" y="115" width="14" height="17" rx="2" fill="#5777ad"/><rect x="291" y="104" width="14" height="28" rx="2" fill="#7999d0"/></svg></div><div class="p-6 flex flex-col flex-1"><h3 class="font-semibold text-lg">Netflix Content Analytics Dashboard</h3><p class="mt-3 text-sm leading-relaxed text-neutral-400">A two-page interactive Power BI dashboard for KPIs, content distribution, release years, ratings, countries, monthly trends, and slicer-driven exploration.</p><div class="mt-5 flex flex-wrap gap-1.5"><span class="tag">Power BI</span><span class="tag">Power Query</span><span class="tag">DAX</span></div></div></article>
-      <article class="card rounded-2xl overflow-hidden flex flex-col"><div class="project-preview" role="img" aria-label="Retail sales dashboard preview with revenue KPIs, category performance, and monthly sales trend"><svg viewBox="0 0 360 160" preserveAspectRatio="none"><defs><pattern id="gridC" width="26" height="26" patternUnits="userSpaceOnUse"><path d="M26 0H0V26" fill="none" stroke="#fff" stroke-opacity=".04"/></pattern><linearGradient id="barC" x1="0" x2="1"><stop stop-color="#3b82f6"/><stop offset="1" stop-color="#adc6ff"/></linearGradient></defs><rect width="360" height="160" fill="#0a0e17"/><rect width="360" height="160" fill="url(#gridC)"/><text x="20" y="23" fill="#adc6ff" font-family="monospace" font-size="8" letter-spacing="1.4">RETAIL · SALES DASHBOARD</text><rect x="20" y="35" width="104" height="35" rx="5" fill="#141824" stroke="#fff" stroke-opacity=".1"/><text x="30" y="49" fill="#8d96a9" font-family="monospace" font-size="7">TOTAL REVENUE</text><text x="30" y="63" fill="#fff" font-family="sans-serif" font-size="15" font-weight="600">$2.3M</text><rect x="135" y="35" width="88" height="35" rx="5" fill="#141824" stroke="#fff" stroke-opacity=".1"/><text x="145" y="49" fill="#8d96a9" font-family="monospace" font-size="7">ORDERS</text><text x="145" y="63" fill="#fff" font-family="sans-serif" font-size="15" font-weight="600">12.4K</text><rect x="234" y="35" width="106" height="35" rx="5" fill="#141824" stroke="#fff" stroke-opacity=".1"/><text x="244" y="49" fill="#8d96a9" font-family="monospace" font-size="7">GROWTH</text><text x="244" y="63" fill="#adc6ff" font-family="sans-serif" font-size="15" font-weight="600">+18.6%</text><text x="20" y="94" fill="#8d96a9" font-family="monospace" font-size="7">CATEGORY SALES</text><rect x="20" y="104" width="126" height="7" rx="3" fill="#1d2637"/><rect x="20" y="104" width="105" height="7" rx="3" fill="url(#barC)"/><rect x="20" y="121" width="126" height="7" rx="3" fill="#1d2637"/><rect x="20" y="121" width="79" height="7" rx="3" fill="#6287c3"/><rect x="20" y="138" width="126" height="7" rx="3" fill="#1d2637"/><rect x="20" y="138" width="53" height="7" rx="3" fill="#355681"/><text x="170" y="94" fill="#8d96a9" font-family="monospace" font-size="7">MONTHLY TREND</text><path d="M170 137 L194 128 L216 131 L239 110 L263 117 L286 92 L311 101 L339 75" fill="none" stroke="#adc6ff" stroke-width="2.5"/><circle cx="339" cy="75" r="3.5" fill="#3b82f6"/></svg></div><div class="p-6 flex flex-col flex-1"><h3 class="font-semibold text-lg">Retail Store Sales Dashboard</h3><p class="mt-3 text-sm leading-relaxed text-neutral-400">An Excel dashboard built by organizing sales data, creating pivot tables and charts, applying filters, and calculating business metrics for reporting.</p><div class="mt-5 flex flex-wrap gap-1.5"><span class="tag">Excel</span><span class="tag">Pivot Tables</span><span class="tag">Charts</span></div></div></article>
-    </div></section>
+    <section id="projects" class="max-w-6xl mx-auto px-5 sm:px-8 py-24 sm:py-32"><p class="font-mono text-xs text-brand-400 uppercase tracking-widest">Selected work</p><h2 class="mt-3 text-3xl sm:text-4xl font-semibold tracking-tight">Predictive models, analysis, and dashboards.</h2>
+      <div id="project-grid" class="grid lg:grid-cols-3 lg:auto-rows-fr gap-5 mt-12"></div>
+      <template id="project-card">
+        <article class="card rounded-2xl overflow-hidden flex flex-col min-w-0">
+          <div class="project-preview"><img loading="lazy" decoding="async" alt=""></div>
+          <div class="p-6 flex flex-col flex-1">
+            <p class="font-mono text-[10px] text-brand-400 uppercase mb-2"></p>
+            <h3 class="font-semibold text-lg"></h3>
+            <p class="mt-3 text-sm leading-relaxed text-neutral-400" data-description></p>
+            <details class="mt-3 text-xs text-neutral-400 leading-relaxed">
+              <summary class="cursor-pointer text-brand-400 hover:text-white focus-visible:outline">Project highlights</summary>
+              <ul class="list-disc pl-4 mt-2 space-y-1"></ul>
+            </details>
+            <div class="mt-5 mb-6 flex flex-wrap gap-1.5" data-stack></div>
+            <a class="mt-auto self-start inline-flex items-center gap-2 text-sm font-semibold text-brand-400 hover:text-white" target="_blank" rel="noopener noreferrer">
+              <svg width="16" height="16" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M8 .3a8 8 0 0 0-2.53 15.59c.4.07.55-.17.55-.38v-1.49c-2.23.49-2.7-.94-2.7-.94-.36-.93-.89-1.17-.89-1.17-.73-.5.06-.49.06-.49.8.06 1.23.83 1.23.83.72 1.22 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.65-.89-3.65-3.96 0-.87.31-1.59.83-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.22 2.2.82a7.7 7.7 0 0 1 4 0c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.52.56.83 1.28.83 2.15 0 3.08-1.88 3.75-3.66 3.95.29.25.54.74.54 1.49v2.19c0 .21.15.46.55.38A8 8 0 0 0 8 .3Z"/></svg>
+              View on GitHub <span aria-hidden="true" class="material-symbols-outlined text-base">arrow_outward</span>
+            </a>
+          </div>
+        </article>
+      </template>
+      <div class="mt-9 text-center">
+        <a href="https://github.com/mohamedasif06?tab=repositories" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 rounded-xl border border-white/[.12] bg-white/[.03] px-5 py-3 text-sm font-semibold hover:bg-white/[.08]">View All Projects on GitHub <span aria-hidden="true" class="material-symbols-outlined text-base">arrow_outward</span></a>
+      </div>
+    </section>
+    <script>
+      const github = 'https://github.com/mohamedasif06/';
+      const netflix = github + 'Netflix-Data-Analysis';
+      const projects = [
+        {
+          id: 'industrial', title: 'Industrial Machine Failure Forecasting',
+          category: 'Machine Learning | Predictive Maintenance',
+          image: 'industrial.png', alt: 'Dashboard comparing air temperature and failures by machine type, and tool wear by failure status',
+          description: 'Trained classifiers on industrial sensor data to flag equipment at risk of failure. Integrated XGBoost predictions into an interactive Flask monitoring app.',
+          highlights: [
+            'Analyzed temperature, rotational speed, torque and tool wear across 10,000 AI4I 2020 records.',
+            'XGBoost achieved approximately 82.4% recall and 97.3% ROC-AUC on the test set.',
+            'Simulated normal, mixed and fault conditions in the monitoring app.'
+          ],
+          stack: ['Python', 'Pandas', 'NumPy', 'Scikit-learn', 'XGBoost', 'Flask', 'WebSocket'],
+          repository: github + 'Industrial-Machines-Failure-Prediction-System'
+        },
+        {
+          id: 'electricity', title: 'Smart Electricity Consumption Prediction',
+          category: 'Machine Learning | Energy Analytics',
+          image: 'electricity.svg', alt: 'Recorded household power on 24 December 2006 fell from about 4 kW at midnight to below 0.5 kW by 7 pm',
+          description: 'Built a Flask app that uses historical household power readings to forecast electricity use for the next hour and monitor consumption.',
+          highlights: [
+            'Cleaned UCI Individual Household Electric Power Consumption data and engineered features from previous readings.',
+            'Compared regression models and selected XGBoost, with a test R² of about 0.619 and MAE of 0.322.'
+          ],
+          stack: ['Python', 'Pandas', 'NumPy', 'Scikit-learn', 'XGBoost', 'Flask'],
+          repository: github + 'smart-electricity-consumption-prediction'
+        },
+        {
+          id: 'netflix-analysis', title: 'Netflix Data Analysis', category: 'Data Analytics',
+          image: 'netflix-analysis.png', alt: 'Yearly additions to the Netflix catalog',
+          description: 'Cleaned and explored 7,900+ Netflix titles with Python and MySQL to compare genres, ratings, countries and release trends.',
+          highlights: [
+            'Resolved missing, duplicate and inconsistent records before exploratory analysis.',
+            'Used SQL queries and Python charts to compare content types, duration and monthly catalog additions.'
+          ],
+          stack: ['Python', 'Pandas', 'NumPy', 'Matplotlib', 'Seaborn', 'MySQL'],
+          repository: netflix
+        },
+        {
+          id: 'netflix-dashboard', title: 'Netflix Content Analytics Dashboard', category: 'Business Intelligence',
+          image: 'netflix-dashboard.png', alt: 'Netflix Power BI report showing catalog distribution and title trends',
+          description: 'Designed a two-page Power BI dashboard with interactive filters to explore key metrics, content types, genres, ratings, countries and release trends.',
+          stack: ['Power BI', 'Power Query', 'Data Visualization', 'DAX'],
+          repository: netflix + '/blob/main/Netflix%20data%20analysis.pbix'
+        },
+        {
+          id: 'retail-dashboard', title: 'Retail Store Sales Dashboard', category: 'Excel Analytics',
+          image: 'retail-dashboard.png', alt: 'Vrinda Store Excel dashboard comparing sales, orders, customer demographics and channels',
+          description: 'Built an Excel sales dashboard with pivot tables, charts, filters and calculated metrics to compare sales performance across regions and channels.',
+          stack: ['Microsoft Excel', 'Pivot Tables', 'Excel Charts', 'Data Analysis'],
+          repository: github + 'Retail-Store-Sales-Dashboard'
+        }
+      ];
+
+      const grid = document.getElementById('project-grid');
+      const template = document.getElementById('project-card');
+      for (const project of projects) {
+        const card = template.content.firstElementChild.cloneNode(true);
+        card.id = project.id;
+        const image = card.querySelector('img');
+        image.alt = project.alt;
+        image.src = './assets/' + project.image;
+        card.querySelector('p').textContent = project.category;
+        card.querySelector('h3').textContent = project.title;
+        card.querySelector('[data-description]').textContent = project.description;
+        if (!project.highlights) card.querySelector('details').remove();
+        for (const highlight of project.highlights || []) {
+          const item = document.createElement('li');
+          item.textContent = highlight;
+          card.querySelector('ul').append(item);
+        }
+        for (const tech of project.stack) {
+          const badge = document.createElement('span');
+          badge.className = 'tag';
+          badge.textContent = tech;
+          card.querySelector('[data-stack]').append(badge);
+        }
+        const link = card.querySelector('a');
+        link.href = project.repository;
+        link.setAttribute('aria-label', 'View on GitHub — ' + project.title + ' (opens in a new tab)');
+        grid.append(card);
+      }
+    </script>
     <div class="h-px bg-gradient-to-r from-transparent via-white/[.08] to-transparent"></div>
-    <section id="journey" class="max-w-6xl mx-auto px-5 sm:px-8 py-24 sm:py-32"><p class="font-mono text-xs text-brand-400 uppercase tracking-widest">Learning journey</p><h2 class="mt-3 text-3xl sm:text-4xl font-semibold tracking-tight">A deliberate path forward.</h2><ol class="grid sm:grid-cols-2 lg:grid-cols-4 gap-4 mt-12"><li class="card rounded-xl p-5"><span class="mono">01 · Completed</span><h3>Python Fundamentals</h3></li><li class="card rounded-xl p-5"><span class="mono">02 · Completed</span><h3>Python Libraries &amp; EDA</h3></li><li class="card rounded-xl p-5"><span class="mono">03 · Completed</span><h3>Excel &amp; Data Visualization</h3></li><li class="card rounded-xl p-5"><span class="mono">04 · Completed</span><h3>SQL Analytics</h3></li><li class="card rounded-xl p-5"><span class="mono">05 · Completed</span><h3>Power BI &amp; Power Query</h3></li><li class="rounded-xl border border-brand-400/50 bg-brand-500/[.08] p-5 shadow-[0_0_24px_rgba(59,130,246,.12)]"><span class="font-mono text-[10px] uppercase text-brand-400">06 · Current</span><h3 class="mt-2 font-semibold">Statistics</h3></li><li class="card rounded-xl p-5"><span class="mono">07 · Future goal</span><h3>Machine Learning</h3></li><li class="card rounded-xl p-5"><span class="mono">08 · Future goal</span><h3>Agentic AI</h3></li></ol></section>
+    <section id="journey" class="max-w-6xl mx-auto px-5 sm:px-8 py-24 sm:py-32"><p class="font-mono text-xs text-brand-400 uppercase tracking-widest">Learning journey</p><h2 class="mt-3 text-3xl sm:text-4xl font-semibold tracking-tight">A deliberate path forward.</h2><ol class="grid sm:grid-cols-2 lg:grid-cols-4 gap-4 mt-12">
+      <li class="card rounded-xl p-5">
+        <span class="font-mono text-[10px] uppercase text-neutral-400">01 · Completed</span>
+        <h3>Python Fundamentals</h3>
+      </li>
+      <li class="card rounded-xl p-5">
+        <span class="font-mono text-[10px] uppercase text-neutral-400">02 · Completed</span>
+        <h3>Python Libraries and EDA</h3>
+      </li>
+      <li class="card rounded-xl p-5">
+        <span class="font-mono text-[10px] uppercase text-neutral-400">03 · Completed</span>
+        <h3>Excel and Data Visualization</h3>
+      </li>
+      <li class="card rounded-xl p-5">
+        <span class="font-mono text-[10px] uppercase text-neutral-400">04 · Completed</span>
+        <h3>SQL Analytics</h3>
+      </li>
+      <li class="card rounded-xl p-5">
+        <span class="font-mono text-[10px] uppercase text-neutral-400">05 · Completed</span>
+        <h3>Power BI and Power Query</h3>
+      </li>
+      <li class="border border-brand-400/50 bg-brand-500/[.08] shadow-[0_0_24px_rgba(59,130,246,.12)] rounded-xl p-5">
+        <span class="font-mono text-[10px] uppercase text-brand-400">06 · In progress</span>
+        <h3>Statistics</h3>
+      </li>
+      <li class="border border-brand-400/50 bg-brand-500/[.08] shadow-[0_0_24px_rgba(59,130,246,.12)] rounded-xl p-5">
+        <span class="font-mono text-[10px] uppercase text-brand-400">07 · In progress</span>
+        <h3>Machine Learning</h3><p class="mt-2 text-xs text-neutral-400">Completed projects in classification and regression.</p>
+      </li>
+      <li class="border border-brand-400/50 bg-brand-500/[.08] shadow-[0_0_24px_rgba(59,130,246,.12)] rounded-xl p-5">
+        <span class="font-mono text-[10px] uppercase text-brand-400">08 · In progress</span>
+        <h3>Backend Development and APIs</h3>
+      </li>
+      <li class="border border-brand-400/50 bg-brand-500/[.08] shadow-[0_0_24px_rgba(59,130,246,.12)] rounded-xl p-5">
+        <span class="font-mono text-[10px] uppercase text-brand-400">09 · Ongoing</span>
+        <h3>Data Structures and Algorithms</h3>
+      </li>
+      <li class="border border-brand-400/50 bg-brand-500/[.08] shadow-[0_0_24px_rgba(59,130,246,.12)] rounded-xl p-5">
+        <span class="font-mono text-[10px] uppercase text-brand-400">10 · Learning and exploration</span>
+        <h3>Agentic AI</h3>
+      </li>
+    </ol></section>
     <div class="h-px bg-gradient-to-r from-transparent via-white/[.08] to-transparent"></div>
-    <section id="achievements" class="max-w-6xl mx-auto px-5 sm:px-8 py-24 sm:py-32"><p class="font-mono text-xs text-brand-400 uppercase tracking-widest">Progress &amp; credentials</p><h2 class="mt-3 text-3xl sm:text-4xl font-semibold tracking-tight">Consistent practice, verified learning.</h2><div class="grid md:grid-cols-3 gap-5 mt-12"><div class="card rounded-2xl p-6"><p class="mono">LeetCode solved</p><p class="text-4xl font-bold mt-2">68+</p><p class="mt-3 text-sm text-neutral-400">33 Python problems · 35 SQL problems</p></div><div class="card rounded-2xl p-6 md:col-span-2"><p class="mono">Problem solving</p><p class="mt-3 text-sm text-neutral-400 leading-relaxed">Regular practice strengthens logical thinking, algorithmic reasoning, SQL query writing, data manipulation, and coding consistency.</p></div></div><div class="grid md:grid-cols-3 gap-5 mt-5"><article class="card rounded-2xl p-6"><p class="mono">Completed · Udemy</p><h3 class="mt-3 font-semibold">100 Days of Code – The Complete Python Pro Bootcamp</h3></article><article class="card rounded-2xl p-6"><p class="font-mono text-[10px] uppercase text-emerald-400">Earned · AWS</p><h3 class="mt-3 font-semibold">AWS Certified AI Practitioner</h3></article><article class="card rounded-2xl p-6"><p class="mono">Completed · Forage</p><h3 class="mt-3 font-semibold">Deloitte Australia Data Analytics Job Simulation</h3></article></div></section>
-    <section class="max-w-4xl mx-auto px-5 sm:px-8 py-24 sm:py-32 text-center"><p class="font-mono text-xs text-brand-400 uppercase tracking-widest">Career objective</p><h2 class="mt-3 text-3xl sm:text-4xl font-semibold tracking-tight">Building today. Preparing for tomorrow.</h2><p class="mt-6 text-neutral-400 leading-relaxed">My goal is to become a highly skilled engineer specializing in Data Analytics, Machine Learning, and Artificial Intelligence. I am looking for opportunities where I can work with real-world data, strengthen my technical skills, learn from experienced professionals, and contribute to meaningful projects.</p></section>
+    <section id="achievements" class="max-w-6xl mx-auto px-5 sm:px-8 py-24 sm:py-32"><p class="font-mono text-xs text-brand-400 uppercase tracking-widest">Progress &amp; credentials</p><h2 class="mt-3 text-3xl sm:text-4xl font-semibold tracking-tight">Consistent practice, verified learning.</h2><div class="grid md:grid-cols-3 gap-5 mt-12"><div class="card rounded-2xl p-6"><p class="mono">LeetCode solved</p><p class="text-4xl font-bold mt-2">110+</p><p class="mt-3 text-sm text-neutral-400">56 Python · 41 MySQL · 13 Java</p></div><div class="card rounded-2xl p-6 md:col-span-2"><p class="mono">Problem solving</p><p class="mt-3 text-sm text-neutral-400 leading-relaxed">Consistently practicing programming, data structures, algorithms, and SQL problem-solving to strengthen logical thinking, analytical reasoning, and coding skills.</p></div></div><div class="grid md:grid-cols-3 gap-5 mt-5"><article class="card rounded-2xl p-6"><p class="mono">Completed · Udemy</p><h3 class="mt-3 font-semibold">100 Days of Code – The Complete Python Pro Bootcamp</h3></article><article class="card rounded-2xl p-6"><p class="font-mono text-[10px] uppercase text-emerald-400">Earned · AWS</p><h3 class="mt-3 font-semibold">AWS Certified AI Practitioner</h3></article><article class="card rounded-2xl p-6"><p class="mono">Completed · Forage</p><h3 class="mt-3 font-semibold">Deloitte Australia Data Analytics Job Simulation</h3></article></div></section>
+    <section class="max-w-4xl mx-auto px-5 sm:px-8 py-24 sm:py-32 text-center"><p class="font-mono text-xs text-brand-400 uppercase tracking-widest">Career objective</p><h2 class="mt-3 text-3xl sm:text-4xl font-semibold tracking-tight">Building today. Preparing for tomorrow.</h2><p class="mt-6 text-neutral-400 leading-relaxed">My goal is to become a skilled engineer with a strong foundation in Data Analytics, Machine Learning, and Artificial Intelligence. I aim to develop practical, data-driven solutions, build intelligent applications, and continuously improve my technical and problem-solving abilities while contributing to meaningful real-world projects.</p></section>
     <div class="h-px bg-gradient-to-r from-transparent via-white/[.08] to-transparent"></div>
     <section id="contact" class="max-w-6xl mx-auto px-5 sm:px-8 py-24 sm:py-32"><div class="grid lg:grid-cols-2 gap-10"><div><p class="font-mono text-xs text-brand-400 uppercase tracking-widest">Get in touch</p><h2 class="mt-3 text-3xl sm:text-4xl font-semibold tracking-tight">Let’s connect.</h2><p class="mt-5 text-neutral-400">Open to learning, conversations about data, and meaningful entry-level opportunities.</p></div><div class="grid sm:grid-cols-2 gap-4"><a class="card rounded-xl p-5" href="mailto:mohamedasifofficial06@gmail.com"><span class="mono">Email</span><p class="mt-3 text-sm break-all font-medium">mohamedasifofficial06@gmail.com</p></a><a class="card rounded-xl p-5" target="_blank" rel="noopener noreferrer" href="https://www.linkedin.com/in/mohamedasifar"><span class="mono">LinkedIn</span><p class="mt-3 text-sm font-medium">View profile ↗</p></a><a class="card rounded-xl p-5" target="_blank" rel="noopener noreferrer" href="https://github.com/mohamedasif06"><span class="mono">GitHub</span><p class="mt-3 text-sm font-medium">Explore repositories ↗</p></a><div class="card rounded-xl p-5"><span class="mono">Location</span><p class="mt-3 text-sm font-medium">Trichy, Tamil Nadu, India</p></div></div></div></section>
   </main>
